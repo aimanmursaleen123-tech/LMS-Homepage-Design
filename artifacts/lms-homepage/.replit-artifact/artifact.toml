@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "LMS Homepage"
+version = "1.0.0"
+id = "artifacts/lms-homepage"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19935
+
+[services.development]
+run = "pnpm --filter @workspace/lms-homepage run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/lms-homepage", "run", "build" ]
+publicDir = "artifacts/lms-homepage/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19935"
+BASE_PATH = "/"
