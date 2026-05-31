@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cloud Computing with AWS — LearnFlow</title>
+    <style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Arial, sans-serif; background:#f0f4ff; color:#1e293b; }
+  .cover {
+    background: linear-gradient(135deg,#6c47ff,#4f46e5,#0ea5e9);
+    color:#fff; padding:52px 60px 48px; position:relative; overflow:hidden;
+  }
+  .cover::before { content:''; position:absolute; right:-80px; top:-80px;
+    width:350px; height:350px; border-radius:50%; background:rgba(255,255,255,0.07); }
+  .badge { display:inline-block; background:rgba(255,255,255,0.2);
+    border:1px solid rgba(255,255,255,0.3); border-radius:999px;
+    padding:6px 18px; font-size:13px; font-weight:700; margin-bottom:20px; }
+  .free { background:#10b981; padding:3px 12px; border-radius:999px;
+    font-size:11px; font-weight:800; letter-spacing:.5px; }
+  .cover h1 { font-size:32px; font-weight:800; line-height:1.2; margin-bottom:18px;
+    position:relative; z-index:1; max-width:640px; }
+  .meta { display:flex; gap:28px; flex-wrap:wrap; font-size:14px;
+    opacity:0.9; position:relative; z-index:1; }
+  .content { max-width:840px; margin:0 auto; padding:40px 28px 80px; }
+  .toc { background:#fff; border-radius:16px; padding:28px 32px;
+    margin-bottom:28px; box-shadow:0 4px 18px rgba(99,102,241,.1);
+    border:1px solid #e8e3ff; }
+  .toc h2 { font-size:17px; font-weight:800; margin-bottom:16px; }
+  .toc-item { display:flex; align-items:center; gap:12px; padding:9px 0;
+    border-bottom:1px solid #f1f5f9; font-size:14px; color:#475569; }
+  .toc-item:last-child { border:none; }
+  .toc-num { background:linear-gradient(135deg,#6c47ff,#4f46e5); color:#fff;
+    width:26px; height:26px; border-radius:50%; display:flex; align-items:center;
+    justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+  .module { background:#fff; border-radius:16px; padding:32px 36px;
+    margin-bottom:26px; box-shadow:0 4px 18px rgba(99,102,241,.08);
+    border-left:5px solid #6c47ff; border:1px solid #e8e3ff; border-left:5px solid #6c47ff; }
+  .mod-badge { display:inline-block; background:#ede9fe; color:#6c47ff;
+    font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px;
+    padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+  .module h2 { font-size:20px; font-weight:800; margin-bottom:22px; color:#1e293b; }
+  .lesson { margin-bottom:24px; padding-bottom:24px; border-bottom:1px dashed #e2e8f0; }
+  .lesson:last-child { border:none; margin:0; padding:0; }
+  .lesson h3 { font-size:15px; font-weight:700; color:#4f46e5; margin-bottom:10px;
+    display:flex; align-items:center; gap:8px; }
+  .lesson h3::before { content:''; width:8px; height:8px; background:#6c47ff;
+    border-radius:50%; display:inline-block; flex-shrink:0; }
+  .lesson p { font-size:14px; line-height:1.85; color:#475569; margin-bottom:12px; }
+  pre { background:#0f172a; color:#7dd3fc; padding:18px 22px; border-radius:12px;
+    font-family:'Courier New',monospace; font-size:12.5px; line-height:1.75;
+    margin:12px 0; overflow-x:auto; white-space:pre-wrap;
+    border:1px solid #1e3a5f; }
+  .done { background:linear-gradient(135deg,#6c47ff,#0ea5e9); color:#fff;
+    border-radius:16px; padding:30px 36px; text-align:center; margin-top:8px; }
+  .done h3 { font-size:20px; font-weight:800; margin-bottom:8px; }
+  .done p { font-size:14px; opacity:.9; line-height:1.7; }
+  .footer { text-align:center; padding:32px; color:#94a3b8; font-size:13px;
+    border-top:1px solid #e2e8f0; }
+  .footer strong { color:#6c47ff; }
+  @media print {
+    body { background:#fff; }
+    .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .done  { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .module { break-inside:avoid; }
+  }</style>
+  </head>
+  <body>
+  <div class="cover">
+    <div class="badge">LearnFlow Academy &nbsp;|&nbsp; <span class="free">100% FREE</span></div>
+    <h1>Cloud Computing with AWS</h1>
+    <div class="meta">
+      <span>&#128100; Sophia Li</span>
+      <span>&#128193; IT</span>
+      <span>&#127919; Intermediate</span>
+      <span>&#9200; 35 Hours</span>
+    </div>
+  </div>
+  <div class="content">
+    <div class="toc">
+      <h2>&#128203; Table of Contents</h2>
+      
+      <div class="toc-item">
+        <div class="toc-num">1</div>
+        <strong>Cloud Computing with AWS</strong>
+      </div>
+    </div>
+    
+        <div class="module">
+          <div class="mod-badge">Module 1</div>
+          <h2>Cloud Computing with AWS</h2>
+          
+        <div class="lesson">
+          <h3>What is Cloud Computing?</h3>
+          <p>Cloud computing means using servers, storage, and services over the internet instead of your own hardware. AWS (Amazon Web Services) has 33% market share. AWS certification salary: Rs.150,000-500,000/month.</p>
+          <pre>AWS CORE SERVICES:
+
+  COMPUTE:
+    EC2         Virtual servers (Linux or Windows)
+    Lambda      Run code without managing servers
+    ECS/EKS     Docker containers / Kubernetes
+
+  STORAGE:
+    S3          Object storage (files, images, backups)
+    EBS         Block storage attached to EC2
+    Glacier     Long-term cheap archive
+
+  DATABASE:
+    RDS         Managed PostgreSQL, MySQL, Oracle
+    DynamoDB    NoSQL key-value database
+    ElastiCache Redis/Memcached for caching
+
+  NETWORKING:
+    VPC         Your private network in AWS
+    Route 53    DNS management + domain registrar
+    CloudFront  CDN — deliver content globally fast
+    ELB         Load balancer for high traffic
+
+  SECURITY:
+    IAM         Users, groups, roles, permissions
+    KMS         Encryption key management
+    WAF         Block malicious web traffic
+    Shield      DDoS protection
+
+  FREE TIER:
+    EC2 t2.micro — 750 hours/month FREE
+    S3            — 5GB FREE
+    Lambda        — 1M requests/month FREE</pre>
+        </div>
+        <div class="lesson">
+          <h3>Deploy a Website on AWS</h3>
+          <p>Deploy a complete web app on AWS using S3 for static files and EC2 for the backend server. This is the standard production setup used by thousands of companies.</p>
+          <pre># DEPLOY STATIC SITE ON S3
+  # (React, HTML/CSS, any frontend)
+
+  # Install AWS CLI
+  pip install awscli
+  aws configure   # enter Access Key + Secret Key
+
+  # Build your React app
+  npm run build
+
+  # Create S3 bucket
+  aws s3 mb s3://my-learnflow-website
+
+  # Upload all files
+  aws s3 sync ./dist s3://my-learnflow-website --acl public-read
+
+  # Enable website hosting
+  aws s3 website s3://my-learnflow-website     --index-document index.html     --error-document index.html
+
+  # ─────────────────────────────────────────────
+  # LAUNCH EC2 BACKEND SERVER
+  # ─────────────────────────────────────────────
+
+  # AMI:           Amazon Linux 2
+  # Instance type: t2.micro (FREE tier)
+  # Security Group: Allow ports 22, 80, 443, 3000
+
+  # SSH into your server
+  ssh -i my-key.pem ec2-user@your-public-ip
+
+  # Install Node.js on the server
+  curl -fsSL https://rpm.nodesource.com/setup_18.x | sudo bash
+  sudo yum install -y nodejs
+
+  # Deploy your app
+  git clone https://github.com/yourname/yourapp.git
+  cd yourapp
+  npm install
+  node server.js &
+
+  # Your app is now live at:
+  # http://your-public-ip:3000</pre>
+        </div>
+        </div>
+    <div class="done">
+      <h3>&#127881; Congratulations!</h3>
+      <p>You completed <strong>Cloud Computing with AWS</strong>.<br>
+      Login to LearnFlow to download your certificate.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <strong>LearnFlow Academy</strong> &mdash; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All Courses are 100% FREE
+  </div>
+  </body>
+  </html>

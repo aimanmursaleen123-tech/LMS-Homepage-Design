@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Data Analytics with Python & SQL — LearnFlow</title>
+    <style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Arial, sans-serif; background:#f0f4ff; color:#1e293b; }
+  .cover {
+    background: linear-gradient(135deg,#6c47ff,#4f46e5,#0ea5e9);
+    color:#fff; padding:52px 60px 48px; position:relative; overflow:hidden;
+  }
+  .cover::before { content:''; position:absolute; right:-80px; top:-80px;
+    width:350px; height:350px; border-radius:50%; background:rgba(255,255,255,0.07); }
+  .badge { display:inline-block; background:rgba(255,255,255,0.2);
+    border:1px solid rgba(255,255,255,0.3); border-radius:999px;
+    padding:6px 18px; font-size:13px; font-weight:700; margin-bottom:20px; }
+  .free { background:#10b981; padding:3px 12px; border-radius:999px;
+    font-size:11px; font-weight:800; letter-spacing:.5px; }
+  .cover h1 { font-size:32px; font-weight:800; line-height:1.2; margin-bottom:18px;
+    position:relative; z-index:1; max-width:640px; }
+  .meta { display:flex; gap:28px; flex-wrap:wrap; font-size:14px;
+    opacity:0.9; position:relative; z-index:1; }
+  .content { max-width:840px; margin:0 auto; padding:40px 28px 80px; }
+  .toc { background:#fff; border-radius:16px; padding:28px 32px;
+    margin-bottom:28px; box-shadow:0 4px 18px rgba(99,102,241,.1);
+    border:1px solid #e8e3ff; }
+  .toc h2 { font-size:17px; font-weight:800; margin-bottom:16px; }
+  .toc-item { display:flex; align-items:center; gap:12px; padding:9px 0;
+    border-bottom:1px solid #f1f5f9; font-size:14px; color:#475569; }
+  .toc-item:last-child { border:none; }
+  .toc-num { background:linear-gradient(135deg,#6c47ff,#4f46e5); color:#fff;
+    width:26px; height:26px; border-radius:50%; display:flex; align-items:center;
+    justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+  .module { background:#fff; border-radius:16px; padding:32px 36px;
+    margin-bottom:26px; box-shadow:0 4px 18px rgba(99,102,241,.08);
+    border-left:5px solid #6c47ff; border:1px solid #e8e3ff; border-left:5px solid #6c47ff; }
+  .mod-badge { display:inline-block; background:#ede9fe; color:#6c47ff;
+    font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px;
+    padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+  .module h2 { font-size:20px; font-weight:800; margin-bottom:22px; color:#1e293b; }
+  .lesson { margin-bottom:24px; padding-bottom:24px; border-bottom:1px dashed #e2e8f0; }
+  .lesson:last-child { border:none; margin:0; padding:0; }
+  .lesson h3 { font-size:15px; font-weight:700; color:#4f46e5; margin-bottom:10px;
+    display:flex; align-items:center; gap:8px; }
+  .lesson h3::before { content:''; width:8px; height:8px; background:#6c47ff;
+    border-radius:50%; display:inline-block; flex-shrink:0; }
+  .lesson p { font-size:14px; line-height:1.85; color:#475569; margin-bottom:12px; }
+  pre { background:#0f172a; color:#7dd3fc; padding:18px 22px; border-radius:12px;
+    font-family:'Courier New',monospace; font-size:12.5px; line-height:1.75;
+    margin:12px 0; overflow-x:auto; white-space:pre-wrap;
+    border:1px solid #1e3a5f; }
+  .done { background:linear-gradient(135deg,#6c47ff,#0ea5e9); color:#fff;
+    border-radius:16px; padding:30px 36px; text-align:center; margin-top:8px; }
+  .done h3 { font-size:20px; font-weight:800; margin-bottom:8px; }
+  .done p { font-size:14px; opacity:.9; line-height:1.7; }
+  .footer { text-align:center; padding:32px; color:#94a3b8; font-size:13px;
+    border-top:1px solid #e2e8f0; }
+  .footer strong { color:#6c47ff; }
+  @media print {
+    body { background:#fff; }
+    .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .done  { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .module { break-inside:avoid; }
+  }</style>
+  </head>
+  <body>
+  <div class="cover">
+    <div class="badge">LearnFlow Academy &nbsp;|&nbsp; <span class="free">100% FREE</span></div>
+    <h1>Data Analytics with Python & SQL</h1>
+    <div class="meta">
+      <span>&#128100; Sarah Chen</span>
+      <span>&#128193; Data Science</span>
+      <span>&#127919; Intermediate</span>
+      <span>&#9200; 40 Hours</span>
+    </div>
+  </div>
+  <div class="content">
+    <div class="toc">
+      <h2>&#128203; Table of Contents</h2>
+      
+      <div class="toc-item">
+        <div class="toc-num">1</div>
+        <strong>Python & Data Analytics</strong>
+      </div>
+    </div>
+    
+        <div class="module">
+          <div class="mod-badge">Module 1</div>
+          <h2>Python & Data Analytics</h2>
+          
+        <div class="lesson">
+          <h3>Python for Data Analysis</h3>
+          <p>Python is the #1 language for data science. Key libraries: Pandas (data manipulation), NumPy (numbers), Matplotlib (charts), Scikit-learn (ML). Install: pip install pandas numpy matplotlib seaborn</p>
+          <pre>import pandas as pd
+  import numpy as np
+
+  # Load CSV data
+  df = pd.read_csv("students.csv")
+  print(df.head())         # first 5 rows
+  print(df.shape)          # (rows, columns)
+  print(df.describe())     # statistics
+
+  # Filter rows
+  top_students = df[df["marks"] &gt; 80]
+
+  # Add calculated column
+  df["grade"] = df["marks"].apply(
+      lambda m: "A" if m &gt;= 80 else "B" if m &gt;= 70 else "C"
+  )
+
+  # Group by city, get average marks
+  city_avg = df.groupby("city")["marks"].mean()
+  print(city_avg)
+
+  # Sort and export
+  df.sort_values("marks", ascending=False, inplace=True)
+  df.to_csv("results.csv", index=False)
+  print("Saved!")</pre>
+        </div>
+        <div class="lesson">
+          <h3>SQL for Data Analysis</h3>
+          <p>SQL queries databases. Every data analyst must know SQL. Key commands: SELECT, WHERE, GROUP BY, JOIN, ORDER BY.</p>
+          <pre>-- Basic SELECT
+  SELECT name, marks, city
+  FROM students
+  WHERE marks &gt; 75
+  ORDER BY marks DESC;
+
+  -- Aggregations
+  SELECT
+      city,
+      COUNT(*)    AS total,
+      AVG(marks)  AS avg_marks,
+      MAX(marks)  AS highest,
+      MIN(marks)  AS lowest
+  FROM students
+  GROUP BY city
+  HAVING AVG(marks) &gt; 70
+  ORDER BY avg_marks DESC;
+
+  -- JOIN two tables
+  SELECT
+      s.name,
+      s.marks,
+      c.title   AS course,
+      c.instructor
+  FROM students s
+  INNER JOIN enrollments e ON s.id = e.student_id
+  INNER JOIN courses     c ON e.course_id = c.id
+  WHERE s.marks &gt;= 85;
+
+  -- Find above-average students
+  SELECT name, marks
+  FROM students
+  WHERE marks &gt; (SELECT AVG(marks) FROM students);</pre>
+        </div>
+        </div>
+    <div class="done">
+      <h3>&#127881; Congratulations!</h3>
+      <p>You completed <strong>Data Analytics with Python & SQL</strong>.<br>
+      Login to LearnFlow to download your certificate.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <strong>LearnFlow Academy</strong> &mdash; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All Courses are 100% FREE
+  </div>
+  </body>
+  </html>

@@ -3,142 +3,222 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>LearnFlow — Course Library</title>
+    <title>LearnFlow — All Courses</title>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
       * { margin:0; padding:0; box-sizing:border-box; }
-      body { font-family:'Inter',sans-serif; background:#f0f4ff; color:#1e293b; min-height:100vh; }
-
-      header {
-        background:linear-gradient(135deg,#6c47ff 0%,#4f46e5 50%,#0ea5e9 100%);
-        color:#fff; padding:60px 32px 70px; text-align:center; position:relative; overflow:hidden;
-      }
+      body { font-family:Arial,sans-serif; background:#f0f4ff; }
+      header { background:linear-gradient(135deg,#6c47ff,#4f46e5,#0ea5e9); color:#fff;
+        padding:60px 32px 70px; text-align:center; position:relative; overflow:hidden; }
       header::before { content:''; position:absolute; right:-100px; top:-100px;
         width:400px; height:400px; border-radius:50%; background:rgba(255,255,255,0.07); }
-      header::after { content:''; position:absolute; left:-60px; bottom:-80px;
-        width:300px; height:300px; border-radius:50%; background:rgba(255,255,255,0.05); }
-      .logo { font-size:15px; font-weight:700; letter-spacing:2px; text-transform:uppercase;
-        opacity:0.85; margin-bottom:20px; position:relative; }
-      header h1 { font-size:48px; font-weight:900; margin-bottom:14px; position:relative; line-height:1.1; }
+      .logo { font-size:14px; font-weight:700; letter-spacing:2px;
+        text-transform:uppercase; opacity:.8; margin-bottom:18px; }
+      header h1 { font-size:44px; font-weight:900; margin-bottom:12px; position:relative; }
       header h1 span { color:#a5f3fc; }
-      header p { font-size:17px; opacity:0.9; max-width:520px; margin:0 auto 28px; position:relative; line-height:1.6; }
-      .badge-free { display:inline-block; background:#10b981; color:#fff;
+      header p { font-size:16px; opacity:.9; max-width:520px; margin:0 auto 24px;
+        line-height:1.6; position:relative; }
+      .free-badge { display:inline-block; background:#10b981; color:#fff;
         border-radius:999px; padding:8px 24px; font-size:14px; font-weight:800;
         letter-spacing:.5px; position:relative; }
-      .stats { display:flex; justify-content:center; gap:40px; margin-top:36px;
-        flex-wrap:wrap; position:relative; }
-      .stat { text-align:center; }
-      .stat strong { display:block; font-size:28px; font-weight:900; }
-      .stat span { font-size:13px; opacity:0.8; }
-
-      main { max-width:1100px; margin:0 auto; padding:50px 24px 80px; }
-      .section-title { font-size:22px; font-weight:800; margin-bottom:28px; color:#1e293b;
-        display:flex; align-items:center; gap:10px; }
-      .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:24px; }
-
-      .card { background:#fff; border-radius:20px; padding:30px; text-decoration:none;
-        color:inherit; display:flex; flex-direction:column; gap:10px;
-        box-shadow:0 4px 20px rgba(99,102,241,0.10); border:1px solid #e8e3ff;
-        transition:transform .2s,box-shadow .2s; border-top:5px solid var(--accent); }
-      .card:hover { transform:translateY(-6px); box-shadow:0 12px 40px rgba(99,102,241,0.18); }
-      .card-icon { font-size:36px; }
-      .card-cat { font-size:11px; font-weight:800; text-transform:uppercase;
-        letter-spacing:1.5px; color:var(--accent); }
-      .card h3 { font-size:17px; font-weight:800; line-height:1.3; color:#1e293b; }
-      .instructor { font-size:13px; color:#64748b; }
-      .card-meta { display:flex; gap:16px; font-size:13px; color:#64748b; flex-wrap:wrap; }
-      .card-btn { margin-top:auto; background:var(--accent); color:#fff;
-        border-radius:10px; padding:10px 18px; font-size:13px; font-weight:700;
-        text-align:center; }
-
-      .how-to { background:#fff; border-radius:20px; padding:36px 40px;
-        margin-bottom:40px; box-shadow:0 4px 20px rgba(99,102,241,0.08);
+      main { max-width:1100px; margin:0 auto; padding:48px 20px 80px; }
+      .howto { background:#fff; border-radius:18px; padding:32px 36px;
+        margin-bottom:36px; box-shadow:0 4px 18px rgba(99,102,241,.09);
         border:1px solid #e8e3ff; }
-      .how-to h2 { font-size:20px; font-weight:800; margin-bottom:20px; color:#1e293b; }
-      .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; }
-      .step { text-align:center; padding:20px; background:#f8f7ff; border-radius:14px; }
-      .step-num { width:36px; height:36px; background:linear-gradient(135deg,#6c47ff,#4f46e5);
-        color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center;
-        font-weight:800; font-size:15px; margin:0 auto 12px; }
-      .step h4 { font-size:14px; font-weight:700; margin-bottom:6px; }
+      .howto h2 { font-size:18px; font-weight:800; margin-bottom:20px; }
+      .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+      .step { text-align:center; background:#f8f7ff; border-radius:14px; padding:20px 14px; }
+      .step-n { width:34px; height:34px; background:linear-gradient(135deg,#6c47ff,#4f46e5);
+        color:#fff; border-radius:50%; display:flex; align-items:center;
+        justify-content:center; font-weight:800; margin:0 auto 12px; font-size:15px; }
+      .step h4 { font-size:13px; font-weight:700; margin-bottom:6px; }
       .step p { font-size:12px; color:#64748b; line-height:1.5; }
-
-      footer { text-align:center; padding:32px; color:#94a3b8; font-size:13px;
+      .sec-title { font-size:20px; font-weight:800; margin-bottom:24px; }
+      .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px; }
+      .card { background:#fff; border-radius:18px; padding:26px; text-decoration:none;
+        color:inherit; display:flex; flex-direction:column; gap:8px;
+        box-shadow:0 4px 18px rgba(99,102,241,.09); border:1px solid #e8e3ff;
+        border-top:5px solid var(--c); transition:transform .2s,box-shadow .2s; }
+      .card:hover { transform:translateY(-5px); box-shadow:0 12px 36px rgba(99,102,241,.18); }
+      .card-cat { font-size:11px; font-weight:800; text-transform:uppercase;
+        letter-spacing:1.5px; color:var(--c); }
+      .card h3 { font-size:15px; font-weight:800; line-height:1.3; color:#1e293b; }
+      .by { font-size:12px; color:#64748b; }
+      .card-meta { display:flex; gap:14px; font-size:12px; color:#64748b; }
+      .cta { margin-top:auto; background:var(--c); color:#fff;
+        border-radius:10px; padding:9px 16px; font-size:13px;
+        font-weight:700; text-align:center; }
+      footer { text-align:center; padding:30px; color:#94a3b8; font-size:13px;
         border-top:1px solid #e2e8f0; }
       footer strong { color:#6c47ff; }
-
       @media(max-width:600px) {
-        header h1 { font-size:32px; }
-        .stats { gap:24px; }
-        main { padding:32px 16px 60px; }
+        header h1 { font-size:30px; }
+        .steps { grid-template-columns:repeat(2,1fr); }
+        main { padding:28px 14px 60px; }
       }
     </style>
   </head>
   <body>
     <header>
       <div class="logo">&#127891; LearnFlow Academy</div>
-      <h1>Course <span>Library</span></h1>
-      <p>Expert-led courses on Programming, Freelancing, Cybersecurity & more. Read online or download PDF — all free.</p>
-      <div class="badge-free">&#9989; 100% Free — No Payment Required</div>
-      <div class="stats">
-        <div class="stat"><strong>14+</strong><span>Courses</span></div>
-        <div class="stat"><strong>200k+</strong><span>Learners</span></div>
-        <div class="stat"><strong>100%</strong><span>Free Forever</span></div>
-      </div>
+      <h1>All <span>Courses</span></h1>
+      <p>14 expert-led courses — HTML, Java, Freelancing, Python, Hacking & more. All 100% free.</p>
+      <div class="free-badge">&#9989; 100% FREE — No Payment Required</div>
     </header>
-
     <main>
-      <div class="how-to">
-        <h2>&#128161; How to Use These Courses</h2>
+      <div class="howto">
+        <h2>&#128161; How to Use</h2>
         <div class="steps">
-          <div class="step"><div class="step-num">1</div><h4>Open Course</h4><p>Click any course card to open it in your browser</p></div>
-          <div class="step"><div class="step-num">2</div><h4>Read Online</h4><p>Study the content directly in your browser</p></div>
-          <div class="step"><div class="step-num">3</div><h4>Save as PDF</h4><p>Press Ctrl+P and choose "Save as PDF" to download</p></div>
-          <div class="step"><div class="step-num">4</div><h4>Get Certificate</h4><p>Login to learnflow to get your completion certificate</p></div>
+          <div class="step"><div class="step-n">1</div><h4>Open a Course</h4><p>Click any card to open the course</p></div>
+          <div class="step"><div class="step-n">2</div><h4>Read Online</h4><p>Study all lessons in your browser</p></div>
+          <div class="step"><div class="step-n">3</div><h4>Save as PDF</h4><p>Press Ctrl+P then "Save as PDF"</p></div>
+          <div class="step"><div class="step-n">4</div><h4>Certificate</h4><p>Login to get your certificate</p></div>
         </div>
       </div>
-
-      <div class="section-title">&#128218; Available Courses (3 courses)</div>
+      <div class="sec-title">&#128218; 14 Courses Available</div>
       <div class="grid">
-        
-    <a href="course-1-html___css___web_design_basics.html" class="card" style="--accent:#f97316">
-      <div class="card-icon">&#128187;</div>
-      <div class="card-cat">Programming</div>
-      <h3>HTML & CSS — Web Design Basics</h3>
-      <p class="instructor">by Ahmad Raza</p>
-      <div class="card-meta">
-        <span>&#127919; Beginner</span>
-        <span>&#9200; 20h</span>
-      </div>
-      <div class="card-btn">Open Course &rarr;</div>
-    </a>
-    <a href="course-2-java_programming___beginner_to_pro.html" class="card" style="--accent:#ef4444">
-      <div class="card-icon">&#128187;</div>
-      <div class="card-cat">Programming</div>
-      <h3>Java Programming — Beginner to Pro</h3>
-      <p class="instructor">by Priya Sharma</p>
-      <div class="card-meta">
-        <span>&#127919; Beginner</span>
-        <span>&#9200; 35h</span>
-      </div>
-      <div class="card-btn">Open Course &rarr;</div>
-    </a>
-    <a href="course-3-freelancing_mastery__launch___scale.html" class="card" style="--accent:#f59e0b">
-      <div class="card-icon">&#128188;</div>
-      <div class="card-cat">Freelancing</div>
-      <h3>Freelancing Mastery: Launch & Scale</h3>
-      <p class="instructor">by Omar Hassan</p>
-      <div class="card-meta">
-        <span>&#127919; All Levels</span>
-        <span>&#9200; 18h</span>
-      </div>
-      <div class="card-btn">Open Course &rarr;</div>
-    </a>
-      </div>
+      <a href="course-01-html_css_web_design_basics.html" class="card" style="--c:#6c47ff">
+        <div class="card-cat">Programming</div>
+        <h3>HTML & CSS — Web Design Basics</h3>
+        <p class="by">by Ahmad Raza</p>
+        <div class="card-meta">
+          <span>Beginner</span>
+          <span>20 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-02-java_programming_beginner_to_pro.html" class="card" style="--c:#6c47ff">
+        <div class="card-cat">Programming</div>
+        <h3>Java Programming — Beginner to Pro</h3>
+        <p class="by">by Priya Sharma</p>
+        <div class="card-meta">
+          <span>Beginner</span>
+          <span>35 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-03-freelancing_mastery_launch_scale.html" class="card" style="--c:#f59e0b">
+        <div class="card-cat">Freelancing</div>
+        <h3>Freelancing Mastery: Launch & Scale</h3>
+        <p class="by">by Omar Hassan</p>
+        <div class="card-meta">
+          <span>All Levels</span>
+          <span>18 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-04-full_stack_web_development.html" class="card" style="--c:#6c47ff">
+        <div class="card-cat">Programming</div>
+        <h3>Full-Stack Web Development</h3>
+        <p class="by">by Lucas Rivera</p>
+        <div class="card-meta">
+          <span>Advanced</span>
+          <span>55 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-05-data_analytics_with_python_sql.html" class="card" style="--c:#10b981">
+        <div class="card-cat">Data Science</div>
+        <h3>Data Analytics with Python & SQL</h3>
+        <p class="by">by Sarah Chen</p>
+        <div class="card-meta">
+          <span>Intermediate</span>
+          <span>40 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-06-ethical_hacking_penetration_testing.html" class="card" style="--c:#ef4444">
+        <div class="card-cat">Cybersecurity</div>
+        <h3>Ethical Hacking & Penetration Testing</h3>
+        <p class="by">by James Carter</p>
+        <div class="card-meta">
+          <span>Intermediate</span>
+          <span>32 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-07-digital_marketing_seo.html" class="card" style="--c:#ec4899">
+        <div class="card-cat">Marketing</div>
+        <h3>Digital Marketing & SEO</h3>
+        <p class="by">by Aisha Patel</p>
+        <div class="card-meta">
+          <span>Beginner</span>
+          <span>20 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-08-machine_learning_ai_basics.html" class="card" style="--c:#8b5cf6">
+        <div class="card-cat">AI/ML</div>
+        <h3>Machine Learning & AI Basics</h3>
+        <p class="by">by Dr. Wei Zhang</p>
+        <div class="card-meta">
+          <span>Intermediate</span>
+          <span>45 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-09-ui_ux_design_masterclass.html" class="card" style="--c:#06b6d4">
+        <div class="card-cat">Design</div>
+        <h3>UI/UX Design Masterclass</h3>
+        <p class="by">by Elena Rodriguez</p>
+        <div class="card-meta">
+          <span>All Levels</span>
+          <span>28 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-10-database_management_postgresql.html" class="card" style="--c:#6c47ff">
+        <div class="card-cat">Programming</div>
+        <h3>Database Management & PostgreSQL</h3>
+        <p class="by">by Fatima Al-Zahra</p>
+        <div class="card-meta">
+          <span>Intermediate</span>
+          <span>22 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-11-mobile_app_development_react_native_.html" class="card" style="--c:#6c47ff">
+        <div class="card-cat">Programming</div>
+        <h3>Mobile App Development (React Native)</h3>
+        <p class="by">by Jake Morrow</p>
+        <div class="card-meta">
+          <span>Advanced</span>
+          <span>38 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-12-cloud_computing_with_aws.html" class="card" style="--c:#3b82f6">
+        <div class="card-cat">IT</div>
+        <h3>Cloud Computing with AWS</h3>
+        <p class="by">by Sophia Li</p>
+        <div class="card-meta">
+          <span>Intermediate</span>
+          <span>35 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-13-network_security_defense.html" class="card" style="--c:#ef4444">
+        <div class="card-cat">Cybersecurity</div>
+        <h3>Network Security & Defense</h3>
+        <p class="by">by Marcus Wright</p>
+        <div class="card-meta">
+          <span>Advanced</span>
+          <span>30 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a>
+      <a href="course-14-information_technology_fundamentals.html" class="card" style="--c:#3b82f6">
+        <div class="card-cat">IT</div>
+        <h3>Information Technology Fundamentals</h3>
+        <p class="by">by Dr. Ali Khan</p>
+        <div class="card-meta">
+          <span>Beginner</span>
+          <span>24 Hours</span>
+        </div>
+        <div class="cta">Open Course &rarr;</div>
+      </a></div>
     </main>
-
     <footer>
-      <strong>LearnFlow Academy</strong> &mdash; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All courses are 100% FREE forever
+      <strong>LearnFlow Academy</strong> &mdash; Learn &middot; Grow &middot; Succeed
     </footer>
   </body>
   </html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Java Programming — Beginner to Pro — LearnFlow</title>
+    <style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Arial, sans-serif; background:#f0f4ff; color:#1e293b; }
+  .cover {
+    background: linear-gradient(135deg,#6c47ff,#4f46e5,#0ea5e9);
+    color:#fff; padding:52px 60px 48px; position:relative; overflow:hidden;
+  }
+  .cover::before { content:''; position:absolute; right:-80px; top:-80px;
+    width:350px; height:350px; border-radius:50%; background:rgba(255,255,255,0.07); }
+  .badge { display:inline-block; background:rgba(255,255,255,0.2);
+    border:1px solid rgba(255,255,255,0.3); border-radius:999px;
+    padding:6px 18px; font-size:13px; font-weight:700; margin-bottom:20px; }
+  .free { background:#10b981; padding:3px 12px; border-radius:999px;
+    font-size:11px; font-weight:800; letter-spacing:.5px; }
+  .cover h1 { font-size:32px; font-weight:800; line-height:1.2; margin-bottom:18px;
+    position:relative; z-index:1; max-width:640px; }
+  .meta { display:flex; gap:28px; flex-wrap:wrap; font-size:14px;
+    opacity:0.9; position:relative; z-index:1; }
+  .content { max-width:840px; margin:0 auto; padding:40px 28px 80px; }
+  .toc { background:#fff; border-radius:16px; padding:28px 32px;
+    margin-bottom:28px; box-shadow:0 4px 18px rgba(99,102,241,.1);
+    border:1px solid #e8e3ff; }
+  .toc h2 { font-size:17px; font-weight:800; margin-bottom:16px; }
+  .toc-item { display:flex; align-items:center; gap:12px; padding:9px 0;
+    border-bottom:1px solid #f1f5f9; font-size:14px; color:#475569; }
+  .toc-item:last-child { border:none; }
+  .toc-num { background:linear-gradient(135deg,#6c47ff,#4f46e5); color:#fff;
+    width:26px; height:26px; border-radius:50%; display:flex; align-items:center;
+    justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+  .module { background:#fff; border-radius:16px; padding:32px 36px;
+    margin-bottom:26px; box-shadow:0 4px 18px rgba(99,102,241,.08);
+    border-left:5px solid #6c47ff; border:1px solid #e8e3ff; border-left:5px solid #6c47ff; }
+  .mod-badge { display:inline-block; background:#ede9fe; color:#6c47ff;
+    font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px;
+    padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+  .module h2 { font-size:20px; font-weight:800; margin-bottom:22px; color:#1e293b; }
+  .lesson { margin-bottom:24px; padding-bottom:24px; border-bottom:1px dashed #e2e8f0; }
+  .lesson:last-child { border:none; margin:0; padding:0; }
+  .lesson h3 { font-size:15px; font-weight:700; color:#4f46e5; margin-bottom:10px;
+    display:flex; align-items:center; gap:8px; }
+  .lesson h3::before { content:''; width:8px; height:8px; background:#6c47ff;
+    border-radius:50%; display:inline-block; flex-shrink:0; }
+  .lesson p { font-size:14px; line-height:1.85; color:#475569; margin-bottom:12px; }
+  pre { background:#0f172a; color:#7dd3fc; padding:18px 22px; border-radius:12px;
+    font-family:'Courier New',monospace; font-size:12.5px; line-height:1.75;
+    margin:12px 0; overflow-x:auto; white-space:pre-wrap;
+    border:1px solid #1e3a5f; }
+  .done { background:linear-gradient(135deg,#6c47ff,#0ea5e9); color:#fff;
+    border-radius:16px; padding:30px 36px; text-align:center; margin-top:8px; }
+  .done h3 { font-size:20px; font-weight:800; margin-bottom:8px; }
+  .done p { font-size:14px; opacity:.9; line-height:1.7; }
+  .footer { text-align:center; padding:32px; color:#94a3b8; font-size:13px;
+    border-top:1px solid #e2e8f0; }
+  .footer strong { color:#6c47ff; }
+  @media print {
+    body { background:#fff; }
+    .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .done  { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .module { break-inside:avoid; }
+  }</style>
+  </head>
+  <body>
+  <div class="cover">
+    <div class="badge">LearnFlow Academy &nbsp;|&nbsp; <span class="free">100% FREE</span></div>
+    <h1>Java Programming — Beginner to Pro</h1>
+    <div class="meta">
+      <span>&#128100; Priya Sharma</span>
+      <span>&#128193; Programming</span>
+      <span>&#127919; Beginner</span>
+      <span>&#9200; 35 Hours</span>
+    </div>
+  </div>
+  <div class="content">
+    <div class="toc">
+      <h2>&#128203; Table of Contents</h2>
+      
+      <div class="toc-item">
+        <div class="toc-num">1</div>
+        <strong>Java Fundamentals</strong>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">2</div>
+        <strong>Object-Oriented Programming (OOP)</strong>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">3</div>
+        <strong>Data Structures & Projects</strong>
+      </div>
+    </div>
+    
+        <div class="module">
+          <div class="mod-badge">Module 1</div>
+          <h2>Java Fundamentals</h2>
+          
+        <div class="lesson">
+          <h3>Introduction to Java</h3>
+          <p>Java is one of the most popular programming languages since 1995, created by James Gosling at Sun Microsystems. Key features: Object-Oriented, Platform Independent (JVM), Strongly Typed, Secure, Multithreaded. Used in: Android apps, banking systems, web backends, enterprise software.</p>
+          <pre>// Your first Java program
+  public class HelloWorld {
+      public static void main(String[] args) {
+          System.out.println("Hello, World!");
+          System.out.println("Welcome to Java!");
+
+          // Arithmetic
+          int a = 10, b = 3;
+          System.out.println("Sum:       " + (a + b));  // 13
+          System.out.println("Subtract:  " + (a - b));  //  7
+          System.out.println("Multiply:  " + (a * b));  // 30
+          System.out.println("Divide:    " + (a / b));  //  3
+          System.out.println("Remainder: " + (a % b));  //  1
+      }
+  }</pre>
+        </div>
+        <div class="lesson">
+          <h3>Variables, Data Types & Operators</h3>
+          <p>Java has 8 primitive types. Variables must be declared with type. Naming convention: camelCase. Operators: arithmetic (+,-,*,/,%), comparison (==,!=,<,>), logical (&&,||,!), assignment (=,+=,-=,*=,/=).</p>
+          <pre>// PRIMITIVE DATA TYPES
+  int    age        = 22;            // whole numbers
+  long   population = 8000000000L;   // large numbers
+  double price      = 299.99;        // decimals
+  float  temp       = 36.6f;         // smaller decimals
+  boolean isStudent = true;          // true / false
+  char   grade      = 'A';           // single character
+
+  // STRINGS (reference type)
+  String name = "Ali Khan";
+  String city = "Lahore";
+  System.out.println(name + " lives in " + city);
+  System.out.println("Name length: " + name.length());
+  System.out.println("Uppercase:   " + name.toUpperCase());
+
+  // TYPE CONVERSION
+  int x     = 10;
+  double y  = x;        // auto widening: int -&gt; double
+  int z     = (int)9.9; // manual cast: z = 9 (truncated)
+
+  // OPERATORS
+  System.out.println(10 &gt; 3);         // true
+  System.out.println(5 == 5);         // true
+  System.out.println(true && false);  // false
+  System.out.println(true || false);  // true
+  System.out.println(!true);          // false</pre>
+        </div>
+        <div class="lesson">
+          <h3>Control Flow — Conditions & Loops</h3>
+          <p>If/else makes decisions. Switch handles multiple cases cleanly. For loop runs fixed times. While loop runs until condition is false. For-each loops through arrays/collections.</p>
+          <pre>// IF / ELSE IF / ELSE
+  int marks = 87;
+  if      (marks &gt;= 90) System.out.println("A+ Excellent!");
+  else if (marks &gt;= 80) System.out.println("A  Very Good!");
+  else if (marks &gt;= 70) System.out.println("B  Good");
+  else if (marks &gt;= 60) System.out.println("C  Average");
+  else                  System.out.println("F  Failed");
+
+  // SWITCH
+  String day = "Monday";
+  switch (day) {
+      case "Saturday":
+      case "Sunday":  System.out.println("Weekend!"); break;
+      case "Monday":  System.out.println("Start of week"); break;
+      default:        System.out.println("Weekday");
+  }
+
+  // FOR LOOP
+  for (int i = 1; i &lt;= 5; i++) {
+      System.out.println(i + " x 5 = " + (i * 5));
+  }
+
+  // WHILE LOOP
+  int count = 1;
+  while (count &lt;= 3) {
+      System.out.println("Hello #" + count);
+      count++;
+  }
+
+  // FOR-EACH
+  String[] fruits = {"Mango", "Apple", "Orange"};
+  for (String fruit : fruits) {
+      System.out.println("I like " + fruit);
+  }</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="mod-badge">Module 2</div>
+          <h2>Object-Oriented Programming (OOP)</h2>
+          
+        <div class="lesson">
+          <h3>Classes, Objects & Constructors</h3>
+          <p>A Class is a blueprint. An Object is a real thing made from that blueprint. Constructor initializes the object when created. Fields are the data. Methods are the behaviors.</p>
+          <pre>public class BankAccount {
+      // Fields (data)
+      private String owner;
+      private double balance;
+
+      // Constructor
+      public BankAccount(String owner, double initialBalance) {
+          this.owner   = owner;
+          this.balance = initialBalance;
+      }
+
+      // Methods (behaviors)
+      public void deposit(double amount) {
+          if (amount &gt; 0) {
+              balance += amount;
+              System.out.println("Deposited: Rs." + amount);
+          }
+      }
+
+      public void withdraw(double amount) {
+          if (amount &lt;= balance) {
+              balance -= amount;
+              System.out.println("Withdrawn: Rs." + amount);
+          } else {
+              System.out.println("Insufficient balance!");
+          }
+      }
+
+      public void printStatement() {
+          System.out.println("Owner:   " + owner);
+          System.out.println("Balance: Rs." + balance);
+      }
+  }
+
+  // USE IT:
+  BankAccount acc = new BankAccount("Ali", 5000.0);
+  acc.deposit(2000);
+  acc.withdraw(1000);
+  acc.printStatement();</pre>
+        </div>
+        <div class="lesson">
+          <h3>The 4 Pillars of OOP</h3>
+          <p>1. Encapsulation: hide data using private fields with getters/setters. 2. Inheritance: child class extends parent and reuses its code. 3. Polymorphism: same method name, different behavior per class. 4. Abstraction: hide complexity, show only what's needed.</p>
+          <pre>// 1. ENCAPSULATION
+  class Student {
+      private int age;
+      public int getAge()         { return age; }
+      public void setAge(int a)   { if (a &gt; 0) age = a; }
+  }
+
+  // 2. INHERITANCE
+  class Animal {
+      String name;
+      void eat() { System.out.println(name + " is eating"); }
+  }
+  class Dog extends Animal {
+      void bark() { System.out.println(name + " says Woof!"); }
+  }
+  class Cat extends Animal {
+      void meow() { System.out.println(name + " says Meow!"); }
+  }
+  Dog dog = new Dog(); dog.name = "Tommy";
+  dog.eat(); dog.bark();
+
+  // 3. POLYMORPHISM
+  class Shape     { double area() { return 0; } }
+  class Circle    extends Shape {
+      double r; Circle(double r) { this.r = r; }
+      double area() { return Math.PI * r * r; }
+  }
+  class Rectangle extends Shape {
+      double w, h; Rectangle(double w, double h){this.w=w;this.h=h;}
+      double area() { return w * h; }
+  }
+  Shape[] shapes = { new Circle(5), new Rectangle(4, 6) };
+  for (Shape s : shapes) System.out.println("Area: " + s.area());
+
+  // 4. ABSTRACTION
+  abstract class Vehicle {
+      abstract void start();
+      void stop() { System.out.println("Vehicle stopped"); }
+  }</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="mod-badge">Module 3</div>
+          <h2>Data Structures & Projects</h2>
+          
+        <div class="lesson">
+          <h3>Arrays, ArrayList & HashMap</h3>
+          <p>Arrays hold fixed collections. ArrayList grows dynamically. HashMap stores key-value pairs like a dictionary. These are used in almost every Java program.</p>
+          <pre>import java.util.*;
+
+  // ARRAY (fixed size)
+  String[] names = {"Ali", "Sara", "Omar", "Zara"};
+  Arrays.sort(names);
+  System.out.println(Arrays.toString(names));
+
+  // ARRAYLIST (dynamic)
+  ArrayList&lt;String&gt; courses = new ArrayList&lt;&gt;();
+  courses.add("Java");
+  courses.add("Python");
+  courses.add("React");
+  courses.remove("Python");
+  System.out.println("Courses: " + courses);
+  System.out.println("Total:   " + courses.size());
+
+  for (String c : courses)
+      System.out.println("- " + c);
+
+  // HASHMAP (key -&gt; value)
+  HashMap&lt;String, Integer&gt; grades = new HashMap&lt;&gt;();
+  grades.put("Ali",  95);
+  grades.put("Sara", 88);
+  grades.put("Omar", 76);
+
+  System.out.println("Ali's grade: " + grades.get("Ali"));
+
+  for (String student : grades.keySet())
+      System.out.println(student + ": " + grades.get(student));</pre>
+        </div>
+        <div class="lesson">
+          <h3>Mini Project — Student Grade System</h3>
+          <p>Build a complete Student Grade Management System using all OOP concepts — classes, objects, ArrayList, and methods.</p>
+          <pre>import java.util.*;
+
+  class Student {
+      String name;
+      ArrayList&lt;Integer&gt; marks = new ArrayList&lt;&gt;();
+
+      Student(String name) { this.name = name; }
+
+      void addMark(int mark) { marks.add(mark); }
+
+      double getAverage() {
+          int sum = 0;
+          for (int m : marks) sum += m;
+          return (double) sum / marks.size();
+      }
+
+      String getGrade() {
+          double avg = getAverage();
+          if (avg &gt;= 90) return "A+";
+          if (avg &gt;= 80) return "A";
+          if (avg &gt;= 70) return "B";
+          if (avg &gt;= 60) return "C";
+          return "F";
+      }
+
+      void printReport() {
+          System.out.println("Student: " + name);
+          System.out.printf("Average: %.1f%n", getAverage());
+          System.out.println("Grade:   " + getGrade());
+          System.out.println("-------------------");
+      }
+  }
+
+  public class GradeSystem {
+      public static void main(String[] args) {
+          ArrayList&lt;Student&gt; students = new ArrayList&lt;&gt;();
+
+          Student s1 = new Student("Ali Khan");
+          s1.addMark(88); s1.addMark(92); s1.addMark(79);
+
+          Student s2 = new Student("Sara Ahmed");
+          s2.addMark(95); s2.addMark(97); s2.addMark(93);
+
+          students.add(s1); students.add(s2);
+
+          System.out.println("====== GRADE REPORT ======");
+          for (Student s : students) s.printReport();
+      }
+  }</pre>
+        </div>
+        </div>
+    <div class="done">
+      <h3>&#127881; Congratulations!</h3>
+      <p>You completed <strong>Java Programming — Beginner to Pro</strong>.<br>
+      Login to LearnFlow to download your certificate.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <strong>LearnFlow Academy</strong> &mdash; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All Courses are 100% FREE
+  </div>
+  </body>
+  </html>

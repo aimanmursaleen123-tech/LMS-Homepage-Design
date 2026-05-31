@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Full-Stack Web Development — LearnFlow</title>
+    <style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Arial, sans-serif; background:#f0f4ff; color:#1e293b; }
+  .cover {
+    background: linear-gradient(135deg,#6c47ff,#4f46e5,#0ea5e9);
+    color:#fff; padding:52px 60px 48px; position:relative; overflow:hidden;
+  }
+  .cover::before { content:''; position:absolute; right:-80px; top:-80px;
+    width:350px; height:350px; border-radius:50%; background:rgba(255,255,255,0.07); }
+  .badge { display:inline-block; background:rgba(255,255,255,0.2);
+    border:1px solid rgba(255,255,255,0.3); border-radius:999px;
+    padding:6px 18px; font-size:13px; font-weight:700; margin-bottom:20px; }
+  .free { background:#10b981; padding:3px 12px; border-radius:999px;
+    font-size:11px; font-weight:800; letter-spacing:.5px; }
+  .cover h1 { font-size:32px; font-weight:800; line-height:1.2; margin-bottom:18px;
+    position:relative; z-index:1; max-width:640px; }
+  .meta { display:flex; gap:28px; flex-wrap:wrap; font-size:14px;
+    opacity:0.9; position:relative; z-index:1; }
+  .content { max-width:840px; margin:0 auto; padding:40px 28px 80px; }
+  .toc { background:#fff; border-radius:16px; padding:28px 32px;
+    margin-bottom:28px; box-shadow:0 4px 18px rgba(99,102,241,.1);
+    border:1px solid #e8e3ff; }
+  .toc h2 { font-size:17px; font-weight:800; margin-bottom:16px; }
+  .toc-item { display:flex; align-items:center; gap:12px; padding:9px 0;
+    border-bottom:1px solid #f1f5f9; font-size:14px; color:#475569; }
+  .toc-item:last-child { border:none; }
+  .toc-num { background:linear-gradient(135deg,#6c47ff,#4f46e5); color:#fff;
+    width:26px; height:26px; border-radius:50%; display:flex; align-items:center;
+    justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+  .module { background:#fff; border-radius:16px; padding:32px 36px;
+    margin-bottom:26px; box-shadow:0 4px 18px rgba(99,102,241,.08);
+    border-left:5px solid #6c47ff; border:1px solid #e8e3ff; border-left:5px solid #6c47ff; }
+  .mod-badge { display:inline-block; background:#ede9fe; color:#6c47ff;
+    font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px;
+    padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+  .module h2 { font-size:20px; font-weight:800; margin-bottom:22px; color:#1e293b; }
+  .lesson { margin-bottom:24px; padding-bottom:24px; border-bottom:1px dashed #e2e8f0; }
+  .lesson:last-child { border:none; margin:0; padding:0; }
+  .lesson h3 { font-size:15px; font-weight:700; color:#4f46e5; margin-bottom:10px;
+    display:flex; align-items:center; gap:8px; }
+  .lesson h3::before { content:''; width:8px; height:8px; background:#6c47ff;
+    border-radius:50%; display:inline-block; flex-shrink:0; }
+  .lesson p { font-size:14px; line-height:1.85; color:#475569; margin-bottom:12px; }
+  pre { background:#0f172a; color:#7dd3fc; padding:18px 22px; border-radius:12px;
+    font-family:'Courier New',monospace; font-size:12.5px; line-height:1.75;
+    margin:12px 0; overflow-x:auto; white-space:pre-wrap;
+    border:1px solid #1e3a5f; }
+  .done { background:linear-gradient(135deg,#6c47ff,#0ea5e9); color:#fff;
+    border-radius:16px; padding:30px 36px; text-align:center; margin-top:8px; }
+  .done h3 { font-size:20px; font-weight:800; margin-bottom:8px; }
+  .done p { font-size:14px; opacity:.9; line-height:1.7; }
+  .footer { text-align:center; padding:32px; color:#94a3b8; font-size:13px;
+    border-top:1px solid #e2e8f0; }
+  .footer strong { color:#6c47ff; }
+  @media print {
+    body { background:#fff; }
+    .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .done  { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .module { break-inside:avoid; }
+  }</style>
+  </head>
+  <body>
+  <div class="cover">
+    <div class="badge">LearnFlow Academy &nbsp;|&nbsp; <span class="free">100% FREE</span></div>
+    <h1>Full-Stack Web Development</h1>
+    <div class="meta">
+      <span>&#128100; Lucas Rivera</span>
+      <span>&#128193; Programming</span>
+      <span>&#127919; Advanced</span>
+      <span>&#9200; 55 Hours</span>
+    </div>
+  </div>
+  <div class="content">
+    <div class="toc">
+      <h2>&#128203; Table of Contents</h2>
+      
+      <div class="toc-item">
+        <div class="toc-num">1</div>
+        <strong>Full-Stack Overview & JavaScript</strong>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">2</div>
+        <strong>React.js Frontend</strong>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">3</div>
+        <strong>Node.js Backend & REST APIs</strong>
+      </div>
+    </div>
+    
+        <div class="module">
+          <div class="mod-badge">Module 1</div>
+          <h2>Full-Stack Overview & JavaScript</h2>
+          
+        <div class="lesson">
+          <h3>What is Full-Stack Development?</h3>
+          <p>A Full-Stack Developer builds BOTH frontend (what users see) and backend (server, database, APIs). They are among the highest-paid developers. Frontend: HTML/CSS/React. Backend: Node.js/Express. Database: PostgreSQL/MongoDB.</p>
+          <pre>FULL-STACK TECHNOLOGY ROADMAP:
+
+  FRONTEND (User Interface)
+    HTML5            Structure
+    CSS3 + Tailwind  Styling
+    JavaScript ES6+  Interactivity
+    React.js         UI Components
+    Next.js          Full React Framework
+
+  BACKEND (Server & Logic)
+    Node.js          JavaScript on server
+    Express.js       Web framework
+    REST APIs        Data communication
+    JWT              Authentication
+
+  DATABASE
+    PostgreSQL       Relational (SQL)
+    MongoDB          Non-relational (NoSQL)
+    Redis            Caching / sessions
+
+  TOOLS & DEPLOYMENT
+    Git + GitHub     Version control
+    Vercel / Render  Free hosting
+    Docker           Containerization
+    AWS / GCP        Cloud platforms</pre>
+        </div>
+        <div class="lesson">
+          <h3>Modern JavaScript (ES6+)</h3>
+          <p>JavaScript runs in browsers AND on servers (Node.js). Learn ES6+ features: arrow functions, destructuring, async/await, modules, array methods.</p>
+          <pre>// Arrow functions
+  const greet  = (name) =&gt; "Hello, " + name;
+  const square = n =&gt; n * n;
+
+  // Destructuring
+  const user = { name: "Ali", age: 25, city: "Lahore" };
+  const { name, age, city = "Unknown" } = user;
+
+  const numbers = [1, 2, 3, 4, 5];
+  const [first, second, ...rest] = numbers;
+
+  // Spread operator
+  const arr1 = [1, 2, 3];
+  const arr2 = [4, 5, 6];
+  const combined = [...arr1, ...arr2]; // [1,2,3,4,5,6]
+
+  // Array methods
+  const scores = [45, 82, 91, 67, 88];
+  const passing = scores.filter(s =&gt; s &gt;= 60);
+  const doubled = scores.map(s =&gt; s * 2);
+  const total   = scores.reduce((sum, s) =&gt; sum + s, 0);
+  console.log("Passing:", passing);
+  console.log("Total:",   total);
+
+  // Async/Await (API calls)
+  const getUser = async (id) =&gt; {
+    const res  = await fetch("/api/users/" + id);
+    const data = await res.json();
+    return data;
+  };</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="mod-badge">Module 2</div>
+          <h2>React.js Frontend</h2>
+          
+        <div class="lesson">
+          <h3>React Components & Hooks</h3>
+          <p>React breaks UI into small reusable components. Props pass data from parent to child. useState manages changing data. useEffect runs code when component loads.</p>
+          <pre>// COMPONENT WITH PROPS
+  function CourseCard({ title, instructor, category }) {
+    return (
+      &lt;div className="card"&gt;
+        &lt;span className="badge"&gt;{category}&lt;/span&gt;
+        &lt;h3&gt;{title}&lt;/h3&gt;
+        &lt;p&gt;by {instructor}&lt;/p&gt;
+        &lt;button&gt;Start Learning&lt;/button&gt;
+      &lt;/div&gt;
+    );
+  }
+
+  // USE THE COMPONENT
+  function CoursesPage() {
+    return (
+      &lt;div className="grid"&gt;
+        &lt;CourseCard
+          title="HTML and CSS"
+          instructor="Ahmad Raza"
+          category="Programming"
+        /&gt;
+        &lt;CourseCard
+          title="Java Basics"
+          instructor="Priya Sharma"
+          category="Programming"
+        /&gt;
+      &lt;/div&gt;
+    );
+  }
+
+  // useState HOOK
+  import { useState, useEffect } from "react";
+
+  function Counter() {
+    const [count, setCount] = useState(0);
+    return (
+      &lt;div&gt;
+        &lt;p&gt;Count: {count}&lt;/p&gt;
+        &lt;button onClick={() =&gt; setCount(count + 1)}&gt;+&lt;/button&gt;
+        &lt;button onClick={() =&gt; setCount(count - 1)}&gt;-&lt;/button&gt;
+      &lt;/div&gt;
+    );
+  }
+
+  // useEffect — fetch data on load
+  function UserProfile({ userId }) {
+    const [user, setUser] = useState(null);
+    useEffect(() =&gt; {
+      fetch("/api/users/" + userId)
+        .then(r =&gt; r.json())
+        .then(data =&gt; setUser(data));
+    }, [userId]);
+
+    if (!user) return &lt;p&gt;Loading...&lt;/p&gt;;
+    return &lt;h2&gt;Welcome, {user.name}!&lt;/h2&gt;;
+  }</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="mod-badge">Module 3</div>
+          <h2>Node.js Backend & REST APIs</h2>
+          
+        <div class="lesson">
+          <h3>Building REST APIs with Express.js</h3>
+          <p>A REST API lets the frontend communicate with the backend. HTTP Methods: GET (read), POST (create), PUT (update), DELETE (remove). Express.js makes building APIs in Node.js simple.</p>
+          <pre>const express = require("express");
+  const app = express();
+  app.use(express.json());
+
+  let courses = [
+    { id: 1, title: "HTML & CSS",  instructor: "Ahmad" },
+    { id: 2, title: "Java",        instructor: "Priya" },
+    { id: 3, title: "Freelancing", instructor: "Omar"  },
+  ];
+
+  // GET all courses
+  app.get("/api/courses", (req, res) =&gt; {
+    res.json({ success: true, data: courses });
+  });
+
+  // GET single course
+  app.get("/api/courses/:id", (req, res) =&gt; {
+    const course = courses.find(c =&gt; c.id == req.params.id);
+    if (!course) return res.status(404).json({ error: "Not found" });
+    res.json(course);
+  });
+
+  // POST create
+  app.post("/api/courses", (req, res) =&gt; {
+    const newCourse = { id: Date.now(), ...req.body };
+    courses.push(newCourse);
+    res.status(201).json(newCourse);
+  });
+
+  // PUT update
+  app.put("/api/courses/:id", (req, res) =&gt; {
+    const idx = courses.findIndex(c =&gt; c.id == req.params.id);
+    if (idx === -1) return res.status(404).json({ error: "Not found" });
+    courses[idx] = { ...courses[idx], ...req.body };
+    res.json(courses[idx]);
+  });
+
+  // DELETE
+  app.delete("/api/courses/:id", (req, res) =&gt; {
+    courses = courses.filter(c =&gt; c.id != req.params.id);
+    res.json({ message: "Deleted successfully" });
+  });
+
+  app.listen(3000, () =&gt; console.log("Server running on port 3000"));</pre>
+        </div>
+        </div>
+    <div class="done">
+      <h3>&#127881; Congratulations!</h3>
+      <p>You completed <strong>Full-Stack Web Development</strong>.<br>
+      Login to LearnFlow to download your certificate.</p>
+    </div>
+  </div>
+  <div class="footer">
+    <strong>LearnFlow Academy</strong> &mdash; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All Courses are 100% FREE
+  </div>
+  </body>
+  </html>
