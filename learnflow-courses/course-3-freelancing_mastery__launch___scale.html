@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Freelancing Mastery: Launch & Scale — LearnFlow</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter',sans-serif; background:#f0f4ff; color:#1e293b; }
+    .cover {
+      background: linear-gradient(135deg,#6c47ff 0%,#4f46e5 50%,#0ea5e9 100%);
+      color:#fff; min-height:300px; display:flex; flex-direction:column;
+      justify-content:center; padding:52px 60px; position:relative; overflow:hidden;
+    }
+    .cover::before { content:''; position:absolute; right:-80px; top:-80px;
+      width:380px; height:380px; border-radius:50%; background:rgba(255,255,255,0.07); }
+    .cover::after { content:''; position:absolute; left:-40px; bottom:-60px;
+      width:260px; height:260px; border-radius:50%; background:rgba(255,255,255,0.05); }
+    .badge { display:inline-flex; align-items:center; gap:10px;
+      background:rgba(255,255,255,0.18); border:1px solid rgba(255,255,255,0.3);
+      border-radius:999px; padding:7px 20px; font-size:13px; font-weight:600;
+      margin-bottom:24px; width:fit-content; }
+    .free-tag { background:#10b981; color:#fff; border-radius:999px;
+      padding:3px 12px; font-size:11px; font-weight:800; letter-spacing:.5px; }
+    .cover h1 { font-size:34px; font-weight:800; line-height:1.2; margin-bottom:20px;
+      max-width:620px; position:relative; z-index:1; }
+    .cover .meta { display:flex; gap:30px; flex-wrap:wrap; font-size:14px;
+      opacity:0.9; position:relative; z-index:1; }
+    .cover .meta span { display:flex; align-items:center; gap:7px; }
+    .content { max-width:840px; margin:0 auto; padding:44px 32px 80px; }
+    .toc { background:#fff; border-radius:18px; padding:30px 36px;
+      margin-bottom:30px; box-shadow:0 4px 20px rgba(99,102,241,0.10);
+      border:1px solid #e8e3ff; }
+    .toc-header { font-size:18px; font-weight:800; margin-bottom:18px;
+      color:#1e293b; display:flex; align-items:center; gap:10px; }
+    .toc-item { display:flex; align-items:center; gap:14px; padding:10px 0;
+      border-bottom:1px solid #f1f5f9; font-size:14px; color:#475569; }
+    .toc-item:last-child { border:none; }
+    .toc-num { background:linear-gradient(135deg,#6c47ff,#4f46e5); color:#fff;
+      width:28px; height:28px; border-radius:50%; display:flex; align-items:center;
+      justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+    .module { background:#fff; border-radius:18px; padding:34px 38px;
+      margin-bottom:28px; box-shadow:0 4px 20px rgba(99,102,241,0.08);
+      border:1px solid #e8e3ff; border-left:6px solid #6c47ff; }
+    .module-badge { display:inline-block; background:#ede9fe; color:#6c47ff;
+      font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px;
+      padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+    .module h2 { font-size:21px; font-weight:800; margin-bottom:24px; color:#1e293b; }
+    .lesson { margin-bottom:26px; padding-bottom:26px; border-bottom:1px dashed #e2e8f0; }
+    .lesson:last-child { border:none; margin-bottom:0; padding-bottom:0; }
+    .lesson h3 { font-size:16px; font-weight:700; color:#4f46e5; margin-bottom:10px;
+      display:flex; align-items:center; gap:8px; }
+    .lesson h3::before { content:''; display:inline-block; width:8px; height:8px;
+      background:#6c47ff; border-radius:50%; flex-shrink:0; }
+    .lesson p { font-size:14px; line-height:1.85; color:#475569; margin-bottom:10px; }
+    .lesson ul { padding-left:22px; margin:8px 0; }
+    .lesson li { font-size:14px; line-height:1.8; color:#475569; margin-bottom:4px; }
+    pre { background:#13111f; color:#a5f3fc; padding:20px 24px; border-radius:12px;
+      font-family:'Courier New',monospace; font-size:13px; line-height:1.75;
+      margin:14px 0; overflow-x:auto; white-space:pre-wrap;
+      border:1px solid #2d2b55; }
+    .tip { background:linear-gradient(135deg,#f0fdf4,#dcfce7); border:1px solid #86efac;
+      border-radius:12px; padding:16px 20px; margin:14px 0; font-size:14px; color:#166534; }
+    .tip strong { color:#15803d; font-weight:700; }
+    .highlight { background:#fef3c7; border-radius:5px; padding:2px 7px;
+      font-weight:700; color:#92400e; }
+    .congrats { background:linear-gradient(135deg,#6c47ff,#0ea5e9); color:#fff;
+      border-radius:18px; padding:32px 40px; text-align:center; margin-top:10px; }
+    .congrats h3 { font-size:22px; font-weight:800; margin-bottom:10px; }
+    .congrats p { font-size:14px; opacity:0.9; line-height:1.7; }
+    .footer { text-align:center; padding:36px; color:#94a3b8; font-size:13px;
+      border-top:1px solid #e2e8f0; margin-top:20px; }
+    .footer strong { color:#6c47ff; }
+    @media print {
+      body { background:#fff; }
+      .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .module, .toc, .congrats { break-inside:avoid; }
+    }
+  </style>
+  </head>
+  <body>
+    <div class="cover">
+      <div class="badge">LearnFlow Academy &nbsp;|&nbsp; <span class="free-tag">100% FREE</span></div>
+      <h1>Freelancing Mastery: Launch & Scale</h1>
+      <div class="meta">
+        <span>&#128100; Omar Hassan</span>
+        <span>&#128193; Freelancing</span>
+        <span>&#127919; All Levels</span>
+        <span>&#9200; 18 Hours</span>
+      </div>
+    </div>
+    <div class="content">
+      <div class="toc">
+        <div class="toc-header">&#128203; Table of Contents</div>
+        
+      <div class="toc-item">
+        <div class="toc-num">1</div>
+        <span><strong>Understanding Freelancing</strong></span>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">2</div>
+        <span><strong>Profile & Proposals</strong></span>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">3</div>
+        <span><strong>Pricing, Payments & Growth</strong></span>
+      </div>
+      </div>
+      
+        <div class="module">
+          <div class="module-badge">Module 1</div>
+          <h2>Understanding Freelancing</h2>
+          
+        <div class="lesson">
+          <h3>What is Freelancing?</h3>
+          <p>Freelancing means working independently — you are your own boss. You choose clients, set prices, and work from anywhere. Pakistan and India have millions of successful freelancers earning in dollars!</p>
+          <pre>TOP FREELANCING PLATFORMS:
+
+Fiverr        fiverr.com        Best for beginners
+Upwork        upwork.com        Higher-paying clients
+Freelancer    freelancer.com    Bidding-based
+PeoplePerHour peopleperhour.com UK-based clients
+Toptal        toptal.com        Expert level only
+
+IN-DEMAND SKILLS (Pakistan/India):
+  Web Dev · Graphic Design · Video Editing
+  Content Writing · Data Entry · SEO
+  Voice Over · Translation · Social Media</pre>
+        </div>
+        <div class="lesson">
+          <h3>Picking Your Niche</h3>
+          <p>Focus on ONE skill first. Master it. Then expand. Beginners who try to do everything end up succeeding at nothing.</p>
+          <pre>BEST NICHES TO START:
+
+WEB DEVELOPMENT
+  Skills: HTML, CSS, JavaScript, WordPress
+  Avg Rate: $15-$80/hour
+
+GRAPHIC DESIGN
+  Skills: Canva, Photoshop, Illustrator
+  Avg Rate: $10-$50/hour
+
+VIDEO EDITING
+  Skills: CapCut, Premiere Pro, After Effects
+  Avg Rate: $15-$60/hour
+
+CONTENT WRITING
+  Skills: English writing, SEO knowledge
+  Avg Rate: $10-$40/hour
+
+DATA ENTRY
+  Skills: Excel, Google Sheets, fast typing
+  Avg Rate: $5-$20/hour (easy to start!)</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="module-badge">Module 2</div>
+          <h2>Profile & Proposals</h2>
+          
+        <div class="lesson">
+          <h3>Building a Professional Profile</h3>
+          <p>Your profile is your online resume. First impressions matter!</p>
+          <pre>PHOTO:
+  ✓ Clear face, smiling, good lighting
+  ✓ Professional or neutral background
+  ✗ No sunglasses, group photos, blurry images
+
+HEADLINE FORMULA:
+  [Skill] + [Specialization] + [Credibility]
+
+EXAMPLES:
+  "Expert WordPress Developer | 5+ Years | 200+ Sites"
+  "Creative Logo Designer | Fast Delivery | Revision Unlimited"
+  "Professional Video Editor | YouTube & Instagram Reels"
+
+BIO FORMULA:
+  Line 1: Who you are
+  Line 2: What you specialize in
+  Line 3: Why clients choose you
+  Line 4: Call to action</pre>
+        </div>
+        <div class="lesson">
+          <h3>Writing Proposals That Win</h3>
+          <p>90% of beginners write bad proposals. Here's the winning formula:</p>
+          <pre>WINNING PROPOSAL TEMPLATE:
+
+Line 1 — Show you READ the job:
+"I see you need a modern e-commerce website built in WordPress."
+
+Line 2 — Prove you CAN do it:
+"I have built 30+ WooCommerce stores for clients in USA & UK."
+
+Line 3 — Show YOUR approach:
+"I will first share wireframes, get approval, then build."
+
+Line 4 — Timeline & delivery:
+"Your complete website will be ready in 5 business days."
+
+Line 5 — Ask a question (shows interest):
+"Do you have branding/logo ready, or shall I create one?"
+
+RULES:
+  ✓ Under 150 words
+  ✓ Personalized to THEIR job
+  ✗ Never copy-paste generic templates</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="module-badge">Module 3</div>
+          <h2>Pricing, Payments & Growth</h2>
+          
+        <div class="lesson">
+          <h3>How to Price Your Work</h3>
+          <p>Pricing strategy depends on your experience level:</p>
+          <pre>STAGE 1: NEW FREELANCER (0 reviews)
+  Goal: Get your first 5-star review
+  Price: $5 - $25 per project
+  Time: 1-3 months
+
+STAGE 2: GROWING (5-20 reviews)
+  Goal: Build repeat clients
+  Price: $25 - $150 per project
+  Time: 3-6 months
+
+STAGE 3: EXPERT (20+ reviews)
+  Goal: Monthly retainers
+  Price: $150 - $1000+ per project
+  Time: 6-12 months
+
+PRICING PACKAGES (Gig packages):
+  Basic   $10  — Small task, 2 days
+  Standard $30  — Medium project, 5 days
+  Premium  $75  — Full project, 10 days</pre>
+        </div>
+        <div class="lesson">
+          <h3>Getting Paid — Pakistan & India</h3>
+          <p>Best payment methods for South Asian freelancers:</p>
+          <pre>PAYONEER (Recommended)
+  payoneer.com — Free to sign up
+  Best for: Fiverr, Upwork withdrawals
+  Receive in PKR/INR to local bank
+
+PAYPAL
+  paypal.com — Widely accepted
+  Note: Limited features in Pakistan
+  Better for: India, international
+
+SKRILL
+  skrill.com — Good alternative
+  Works well in both countries
+
+DIRECT BANK (Wire Transfer)
+  For large amounts $500+
+  Some clients prefer this
+
+PRO TIP: Keep 20% of every earning
+for taxes and emergencies!</pre>
+        </div>
+        </div>
+      <div class="congrats">
+        <h3>&#127881; Congratulations!</h3>
+        <p>You have completed <strong>Freelancing Mastery: Launch & Scale</strong>.<br>
+        Login to LearnFlow Student Portal to download your certificate.</p>
+      </div>
+    </div>
+    <div class="footer">
+      <strong>LearnFlow Academy</strong> &nbsp;&mdash;&nbsp; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All Courses are 100% FREE
+    </div>
+  </body>
+  </html>

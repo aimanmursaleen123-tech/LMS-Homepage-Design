@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Java Programming — Beginner to Pro — LearnFlow</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter',sans-serif; background:#f0f4ff; color:#1e293b; }
+    .cover {
+      background: linear-gradient(135deg,#6c47ff 0%,#4f46e5 50%,#0ea5e9 100%);
+      color:#fff; min-height:300px; display:flex; flex-direction:column;
+      justify-content:center; padding:52px 60px; position:relative; overflow:hidden;
+    }
+    .cover::before { content:''; position:absolute; right:-80px; top:-80px;
+      width:380px; height:380px; border-radius:50%; background:rgba(255,255,255,0.07); }
+    .cover::after { content:''; position:absolute; left:-40px; bottom:-60px;
+      width:260px; height:260px; border-radius:50%; background:rgba(255,255,255,0.05); }
+    .badge { display:inline-flex; align-items:center; gap:10px;
+      background:rgba(255,255,255,0.18); border:1px solid rgba(255,255,255,0.3);
+      border-radius:999px; padding:7px 20px; font-size:13px; font-weight:600;
+      margin-bottom:24px; width:fit-content; }
+    .free-tag { background:#10b981; color:#fff; border-radius:999px;
+      padding:3px 12px; font-size:11px; font-weight:800; letter-spacing:.5px; }
+    .cover h1 { font-size:34px; font-weight:800; line-height:1.2; margin-bottom:20px;
+      max-width:620px; position:relative; z-index:1; }
+    .cover .meta { display:flex; gap:30px; flex-wrap:wrap; font-size:14px;
+      opacity:0.9; position:relative; z-index:1; }
+    .cover .meta span { display:flex; align-items:center; gap:7px; }
+    .content { max-width:840px; margin:0 auto; padding:44px 32px 80px; }
+    .toc { background:#fff; border-radius:18px; padding:30px 36px;
+      margin-bottom:30px; box-shadow:0 4px 20px rgba(99,102,241,0.10);
+      border:1px solid #e8e3ff; }
+    .toc-header { font-size:18px; font-weight:800; margin-bottom:18px;
+      color:#1e293b; display:flex; align-items:center; gap:10px; }
+    .toc-item { display:flex; align-items:center; gap:14px; padding:10px 0;
+      border-bottom:1px solid #f1f5f9; font-size:14px; color:#475569; }
+    .toc-item:last-child { border:none; }
+    .toc-num { background:linear-gradient(135deg,#6c47ff,#4f46e5); color:#fff;
+      width:28px; height:28px; border-radius:50%; display:flex; align-items:center;
+      justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+    .module { background:#fff; border-radius:18px; padding:34px 38px;
+      margin-bottom:28px; box-shadow:0 4px 20px rgba(99,102,241,0.08);
+      border:1px solid #e8e3ff; border-left:6px solid #6c47ff; }
+    .module-badge { display:inline-block; background:#ede9fe; color:#6c47ff;
+      font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:1.5px;
+      padding:4px 12px; border-radius:999px; margin-bottom:10px; }
+    .module h2 { font-size:21px; font-weight:800; margin-bottom:24px; color:#1e293b; }
+    .lesson { margin-bottom:26px; padding-bottom:26px; border-bottom:1px dashed #e2e8f0; }
+    .lesson:last-child { border:none; margin-bottom:0; padding-bottom:0; }
+    .lesson h3 { font-size:16px; font-weight:700; color:#4f46e5; margin-bottom:10px;
+      display:flex; align-items:center; gap:8px; }
+    .lesson h3::before { content:''; display:inline-block; width:8px; height:8px;
+      background:#6c47ff; border-radius:50%; flex-shrink:0; }
+    .lesson p { font-size:14px; line-height:1.85; color:#475569; margin-bottom:10px; }
+    .lesson ul { padding-left:22px; margin:8px 0; }
+    .lesson li { font-size:14px; line-height:1.8; color:#475569; margin-bottom:4px; }
+    pre { background:#13111f; color:#a5f3fc; padding:20px 24px; border-radius:12px;
+      font-family:'Courier New',monospace; font-size:13px; line-height:1.75;
+      margin:14px 0; overflow-x:auto; white-space:pre-wrap;
+      border:1px solid #2d2b55; }
+    .tip { background:linear-gradient(135deg,#f0fdf4,#dcfce7); border:1px solid #86efac;
+      border-radius:12px; padding:16px 20px; margin:14px 0; font-size:14px; color:#166534; }
+    .tip strong { color:#15803d; font-weight:700; }
+    .highlight { background:#fef3c7; border-radius:5px; padding:2px 7px;
+      font-weight:700; color:#92400e; }
+    .congrats { background:linear-gradient(135deg,#6c47ff,#0ea5e9); color:#fff;
+      border-radius:18px; padding:32px 40px; text-align:center; margin-top:10px; }
+    .congrats h3 { font-size:22px; font-weight:800; margin-bottom:10px; }
+    .congrats p { font-size:14px; opacity:0.9; line-height:1.7; }
+    .footer { text-align:center; padding:36px; color:#94a3b8; font-size:13px;
+      border-top:1px solid #e2e8f0; margin-top:20px; }
+    .footer strong { color:#6c47ff; }
+    @media print {
+      body { background:#fff; }
+      .cover { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .module, .toc, .congrats { break-inside:avoid; }
+    }
+  </style>
+  </head>
+  <body>
+    <div class="cover">
+      <div class="badge">LearnFlow Academy &nbsp;|&nbsp; <span class="free-tag">100% FREE</span></div>
+      <h1>Java Programming — Beginner to Pro</h1>
+      <div class="meta">
+        <span>&#128100; Priya Sharma</span>
+        <span>&#128193; Programming</span>
+        <span>&#127919; Beginner</span>
+        <span>&#9200; 35 Hours</span>
+      </div>
+    </div>
+    <div class="content">
+      <div class="toc">
+        <div class="toc-header">&#128203; Table of Contents</div>
+        
+      <div class="toc-item">
+        <div class="toc-num">1</div>
+        <span><strong>Getting Started with Java</strong></span>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">2</div>
+        <span><strong>Control Flow & Logic</strong></span>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">3</div>
+        <span><strong>Object-Oriented Programming (OOP)</strong></span>
+      </div>
+      </div>
+      
+        <div class="module">
+          <div class="module-badge">Module 1</div>
+          <h2>Getting Started with Java</h2>
+          
+        <div class="lesson">
+          <h3>What is Java & Why Learn It?</h3>
+          <p>Java is used in billions of devices worldwide. It powers Android apps, banking systems, and enterprise software. Java's famous motto is: <span class='highlight'>Write Once, Run Anywhere</span></p>
+          <pre>// Your first Java program
+public class HelloWorld {
+  public static void main(String[] args) {
+    System.out.println("Hello, World!");
+    System.out.println("I am learning Java!");
+    System.out.println("2 + 3 = " + (2 + 3));
+  }
+}</pre>
+        </div>
+        <div class="lesson">
+          <h3>Variables and Data Types</h3>
+          <p>Variables are storage boxes for data. Java is a strongly-typed language — you must declare the type:</p>
+          <pre>// Integer (whole numbers)
+int age = 22;
+int score = 950;
+
+// Double (decimal numbers)
+double price = 299.99;
+double gpa = 3.75;
+
+// String (text)
+String name = "Ali Khan";
+String city = "Lahore";
+
+// Boolean (true or false)
+boolean isLoggedIn = true;
+boolean hasPaid = false;
+
+// Char (single character)
+char grade = 'A';
+
+// Print them
+System.out.println(name + " is " + age + " years old.");</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="module-badge">Module 2</div>
+          <h2>Control Flow & Logic</h2>
+          
+        <div class="lesson">
+          <h3>If / Else Conditions</h3>
+          <p>Conditions let your program make decisions based on data:</p>
+          <pre>int marks = 87;
+
+if (marks >= 90) {
+  System.out.println("Grade: A+ — Excellent!");
+} else if (marks >= 80) {
+  System.out.println("Grade: A — Very Good!");
+} else if (marks >= 70) {
+  System.out.println("Grade: B — Good!");
+} else if (marks >= 60) {
+  System.out.println("Grade: C — Average");
+} else {
+  System.out.println("Grade: F — Please retry!");
+}</pre>
+        </div>
+        <div class="lesson">
+          <h3>For and While Loops</h3>
+          <p>Loops repeat code automatically — saving you from writing the same thing 100 times!</p>
+          <pre>// For loop — runs exactly n times
+for (int i = 1; i <= 10; i++) {
+  System.out.println(i + " x 5 = " + (i * 5));
+}
+
+// While loop — runs until condition is false
+int count = 0;
+while (count < 5) {
+  System.out.println("Attempt #" + count);
+  count++;
+}
+
+// For-each loop — loop through an array
+String[] fruits = {"Apple", "Mango", "Banana"};
+for (String fruit : fruits) {
+  System.out.println("I like " + fruit);
+}</pre>
+        </div>
+        </div>
+        <div class="module">
+          <div class="module-badge">Module 3</div>
+          <h2>Object-Oriented Programming (OOP)</h2>
+          
+        <div class="lesson">
+          <h3>Classes and Objects</h3>
+          <p>OOP is the heart of Java. A <span class='highlight'>Class</span> is a blueprint. An <span class='highlight'>Object</span> is something created from that blueprint.</p>
+          <pre>public class Student {
+  // Properties (fields)
+  String name;
+  int age;
+  double cgpa;
+
+  // Constructor
+  public Student(String name, int age, double cgpa) {
+    this.name = name;
+    this.age = age;
+    this.cgpa = cgpa;
+  }
+
+  // Method
+  public void printReport() {
+    System.out.println("Name: " + name);
+    System.out.println("Age:  " + age);
+    System.out.println("CGPA: " + cgpa);
+  }
+}
+
+// In main method:
+Student s1 = new Student("Sara", 20, 3.8);
+Student s2 = new Student("Omar", 22, 3.5);
+s1.printReport();
+s2.printReport();</pre>
+        </div>
+        <div class="lesson">
+          <h3>The 4 Pillars of OOP</h3>
+          <p>These 4 principles are asked in EVERY Java interview:</p>
+          <pre>1. ENCAPSULATION
+   Hide data using private fields + getters/setters
+   private int balance;
+   public int getBalance() { return balance; }
+
+2. INHERITANCE
+   Child class inherits from parent class
+   class Animal { void eat() {...} }
+   class Dog extends Animal { void bark() {...} }
+
+3. POLYMORPHISM
+   Same method, different behavior
+   animal.sound(); // Cat → "Meow", Dog → "Woof"
+
+4. ABSTRACTION
+   Hide complexity, show only what's needed
+   abstract class Shape { abstract double area(); }</pre>
+        </div>
+        </div>
+      <div class="congrats">
+        <h3>&#127881; Congratulations!</h3>
+        <p>You have completed <strong>Java Programming — Beginner to Pro</strong>.<br>
+        Login to LearnFlow Student Portal to download your certificate.</p>
+      </div>
+    </div>
+    <div class="footer">
+      <strong>LearnFlow Academy</strong> &nbsp;&mdash;&nbsp; Learn &middot; Grow &middot; Succeed &nbsp;|&nbsp; All Courses are 100% FREE
+    </div>
+  </body>
+  </html>

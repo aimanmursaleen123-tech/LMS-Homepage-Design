@@ -6,3 +6,9 @@ id = "Y3mEyi6NcZfyshPtx3sm-"
 uri = "file://learnflow-website.tar.gz"
 type = "unspecified"
 title = "LearnFlow Website - Complete Source Code"
+
+[[outputs]]
+id = "CsxMh1g_CnAodtAZkN-VJ"
+uri = "file://learnflow-courses.tar.gz"
+type = "unspecified"
+title = "LearnFlow Courses — HTML + PDF (Download)"
