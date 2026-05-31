@@ -17,6 +17,7 @@ import Contact from "@/pages/contact";
 import Quiz from "@/pages/quiz";
 import StudentPortal from "@/pages/student-portal";
 import TeacherPortal from "@/pages/teacher-portal";
+import CourseReader from "@/pages/course-reader";
 
 const queryClient = new QueryClient();
 
@@ -35,6 +36,7 @@ function Router() {
       <Route path="/quiz" component={Quiz} />
       <Route path="/student-portal" component={StudentPortal} />
       <Route path="/teacher-portal" component={TeacherPortal} />
+      <Route path="/course/:id" component={CourseReader} />
       <Route component={NotFound} />
     </Switch>
   );
